@@ -4,7 +4,8 @@ public class Branch01 {
 
     public Branch01(){
         
-        System.out.println("main 브랜치에서 수정");
+        System.out.println("메인 브랜치에서 수정");
+        System.out.println("다음 브랜치에서 작업");
     }
     
 }
